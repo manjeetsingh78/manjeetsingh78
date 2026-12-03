@@ -1,7 +1,7 @@
 <div align="center">
   <div align="center">
-  <img src="./Header.svg" width="100%" alt="Manjeet Singh Advanced Banner" />
-</div>
+    <img src="./Header.svg" width="100%" alt="Manjeet Singh Advanced Banner" />
+  </div>
   
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=25&pause=1000&color=3F51B5&center=true&vCenter=true&width=500&lines=Building+Scalable+MERN+Apps;Automating+with+DevOps+Pipelines;Orchestrating+Kubernetes+Clusters;Java+%26+Cloud+Native+Enthusiast" alt="Typing SVG" />
@@ -10,7 +10,7 @@
 
 <div align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=manjeetsingh78&theme=flat&no-frame=false&no-bg=true&margin-w=4" />
+    <img src="https://github-profile-trophy-eight.vercel.app/?username=manjeetsingh78&theme=flat&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies" />
   </a>
 </div>
 
@@ -35,6 +35,7 @@
         <a href="mailto:rambaghel741791@gmail.com">
           <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
         </a>
+        <!-- Don't forget to replace YOUR_LINKEDIN with your actual handle -->
         <a href="https://linkedin.com/in/YOUR_LINKEDIN">
           <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
         </a>
@@ -59,24 +60,24 @@
   <h3>📊 GitHub Analytics</h3>
 
   <h3>Profile Views</h3>
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=manjeetsingh78.manjeetsingh78" />
+  <img src="https://komarev.com/ghpvc/?username=manjeetsingh78&label=Profile%20views&color=3F51B5&style=flat" alt="Profile Views" />
   <br><br>
 
   <p align="center">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=manjeetsingh78&show_icons=true&theme=tokyonight&hide_border=true" />
+    <img src="https://github-stats-alpha.vercel.app/api?username=manjeetsingh78&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
   </p>
 
   <p align="center">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=manjeetsingh78&layout=compact&theme=tokyonight&hide_border=true" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manjeetsingh78&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
   </p>
 
   <p align="center">
-    <img src="https://streak-stats.demolab.com?user=manjeetsingh78&theme=tokyonight&hide_border=true" />
+    <img src="https://streak-stats.demolab.com?user=manjeetsingh78&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   </p>
 </div>
 <br>
 <br>
 <div align="center">
-  <img src="https://github.com/manjeetsingh78/manjeetsingh78/blob/output/github-contribution-grid-snake.svg" alt="snake animation" />
+  <img src="https://raw.githubusercontent.com/manjeetsingh78/manjeetsingh78/output/github-contribution-grid-snake.svg" alt="snake animation" />
 </div>
 <br>
